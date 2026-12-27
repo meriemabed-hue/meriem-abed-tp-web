@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Mariem Abed</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Ma To-Do List</h1>
+        <p><a href="../index.html">← Retour à l'accueil TP</a></p>
+    </header>
+
+    <main class="conteneur">
+        <section class="boite-todo">
+            <form id="form-tache" class="ligne-ajout">
+                <label for="champ-tache" class="sr-only">Nouvelle tâche</label>
+                <input type="text" id="champ-tache" placeholder="Ajouter une nouvelle tâche...">
+                <button type="submit" id="btn-ajouter">Ajouter</button>
+            </form>
+
+            <div class="filtres">
+                <button type="button" class="btn-filtre actif" data-filtre="toutes">Toutes</button>
+                <button type="button" class="btn-filtre" data-filtre="actives">Actives</button>
+                <button type="button" class="btn-filtre" data-filtre="terminees">Terminées</button>
+            </div>
+
+            <ul id="liste-taches" class="liste-taches"></ul>
+
+            <p id="compteur" class="compteur">0 tâche restante</p>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>&copy; 2026-2027 — Mariem Abed | 2ème BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

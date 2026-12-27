@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur - Mariem Abed</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Convertisseur d'unités et de devises</h1>
+        <p><a href="../index.html">← Retour à l'accueil TP</a></p>
+    </header>
+
+    <main class="conteneur">
+        <section class="boite-conv">
+            <form id="form-conv" novalidate>
+                <div class="champ">
+                    <label for="categorie">Catégorie :</label>
+                    <select id="categorie">
+                        <option value="devises">Devises (TND, EUR, USD)</option>
+                        <option value="longueur">Longueur (m, km, cm)</option>
+                        <option value="temperature">Température (°C, °F, K)</option>
+                    </select>
+                </div>
+
+                <div class="champ">
+                    <label for="valeur">Valeur à convertir :</label>
+                    <input type="text" id="valeur" placeholder="Ex : 100">
+                </div>
+
+                <div class="ligne-unites">
+                    <div class="champ">
+                        <label for="unite-depart">De :</label>
+                        <select id="unite-depart"></select>
+                    </div>
+
+                    <button type="button" id="btn-inverser" class="btn-inverser" title="Inverser les unités">⇄</button>
+
+                    <div class="champ">
+                        <label for="unite-arrivee">Vers :</label>
+                        <select id="unite-arrivee"></select>
+                    </div>
+                </div>
+
+                <div class="resultat" id="resultat" aria-live="polite">
+                    Saisissez une valeur pour voir le résultat.
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>&copy; 2026-2027 — Mariem Abed | 2ème BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

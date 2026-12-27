@@ -1,0 +1,115 @@
+/* CSS Projet 4 : Convertisseur */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #222222;
+}
+
+.entete {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.entete a {
+    color: #dbeafe;
+    text-decoration: none;
+}
+
+.conteneur {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.boite-conv {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.champ {
+    margin-bottom: 16px;
+    flex: 1;
+}
+
+.champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #1e3a5f;
+}
+
+.champ input,
+.champ select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.ligne-unites {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-inverser {
+    margin-top: 10px;
+    padding: 10px 14px;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.btn-inverser:hover {
+    background-color: #2563eb;
+}
+
+.resultat {
+    margin-top: 18px;
+    padding: 16px;
+    background-color: #e8f0fe;
+    border-left: 4px solid #1e3a5f;
+    border-radius: 4px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.resultat.erreur {
+    background-color: #fee2e2;
+    border-left-color: #dc2626;
+    color: #991b1b;
+}
+
+.pied-page {
+    text-align: center;
+    padding: 20px;
+    color: #555555;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+    .ligne-unites {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-inverser {
+        margin-top: 0;
+        margin-bottom: 14px;
+    }
+}

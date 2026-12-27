@@ -1,0 +1,248 @@
+/* CSS Projet 2 : Site d'un restaurant */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf7f2;
+    color: #2c221e;
+    line-height: 1.6;
+}
+
+.entete {
+    background-color: #7c2d12;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.barre-nav {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.35rem;
+    font-weight: bold;
+}
+
+.menu-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+.menu-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-nav a:hover {
+    color: #fde68a;
+}
+
+.btn-hamburger {
+    display: none;
+    background: none;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-size: 1.4rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.banniere {
+    background-color: #9a3412;
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.banniere h1 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.banniere p {
+    margin-bottom: 22px;
+    font-size: 1.1rem;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: #d97706;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-principal:hover {
+    background-color: #b45309;
+}
+
+.section-page {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 45px 20px;
+}
+
+.section-page h2 {
+    text-align: center;
+    color: #7c2d12;
+    margin-bottom: 25px;
+}
+
+.section-claire {
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e7e5e4;
+}
+
+.grille-plats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.carte-plat {
+    background-color: #ffffff;
+    border: 1px solid #e7e5e4;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.carte-plat:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.carte-plat img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenu-plat {
+    padding: 15px;
+}
+
+.contenu-plat h3 {
+    color: #7c2d12;
+    margin-bottom: 6px;
+}
+
+.prix {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #b45309;
+    font-size: 1.1rem;
+}
+
+fieldset {
+    max-width: 550px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #d6d3d1;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+legend {
+    font-weight: bold;
+    color: #7c2d12;
+    padding: 0 8px;
+}
+
+.champ {
+    margin-bottom: 14px;
+}
+
+.champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.champ input {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #a8a29e;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.message-info {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.message-info.erreur {
+    color: #dc2626;
+}
+
+.message-info.succes {
+    color: #15803d;
+}
+
+.pied-page {
+    background-color: #7c2d12;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 20px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .grille-plats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .btn-hamburger {
+        display: block;
+    }
+
+    .menu-nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #7c2d12;
+        padding: 15px 20px;
+    }
+
+    .menu-nav.ouvert {
+        display: block;
+    }
+
+    .menu-nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .grille-plats {
+        grid-template-columns: 1fr;
+    }
+}

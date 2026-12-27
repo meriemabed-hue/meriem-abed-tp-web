@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Yasmin — Restaurant Tunisien</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <div class="barre-nav">
+            <a href="#accueil" class="logo">Dar El Yasmin</a>
+            <button type="button" id="btn-hamburger" class="btn-hamburger" aria-label="Ouvrir le menu">&#9776;</button>
+            <nav id="menu-nav" class="menu-nav" aria-label="Navigation restaurant">
+                <ul>
+                    <li><a href="../index.html">Accueil TP</a></li>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#carte">Carte des plats</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#reservation">Réservation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="banniere">
+            <h1>Bienvenue chez Dar El Yasmin</h1>
+            <p>Cuisine tunisienne authentique préparée chaque jour avec des produits frais.</p>
+            <a href="#reservation" class="btn-principal">Réserver une table</a>
+        </section>
+
+        <section id="carte" class="section-page">
+            <h2>Notre Carte</h2>
+            <div class="grille-plats">
+                <article class="carte-plat">
+                    <img src="images/couscous.svg" alt="Couscous Royal tunisien">
+                    <div class="contenu-plat">
+                        <h3>Couscous Royal</h3>
+                        <p>Semoule fine accompagnée d'agneau, merguez et légumes de saison.</p>
+                        <p class="prix">24 TND</p>
+                    </div>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/brik.svg" alt="Brik à l'oeuf">
+                    <div class="contenu-plat">
+                        <h3>Brik à l'œuf</h3>
+                        <p>Feuille de malsouka croustillante garnie de thon, persil et œuf.</p>
+                        <p class="prix">6 TND</p>
+                    </div>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/ojja.svg" alt="Ojja aux fruits de mer">
+                    <div class="contenu-plat">
+                        <h3>Ojja aux fruits de mer</h3>
+                        <p>Sauce tomate épicée aux poivrons, crevettes et calamars.</p>
+                        <p class="prix">22 TND</p>
+                    </div>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/salade.svg" alt="Salade Méchouia">
+                    <div class="contenu-plat">
+                        <h3>Salade Méchouia</h3>
+                        <p>Poivrons et tomates grillés, huile d'olive, thon et olives.</p>
+                        <p class="prix">8 TND</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos" class="section-page section-claire">
+            <h2>À propos de nous</h2>
+            <p>
+                Situé à La Manouba, <strong>Dar El Yasmin</strong> vous accueille dans une ambiance
+                chaleureuse et familiale. Notre équipe met à l'honneur les recettes traditionnelles
+                tunisiennes revisitées avec simplicité.
+            </p>
+        </section>
+
+        <section id="reservation" class="section-page">
+            <h2>Réserver une table</h2>
+            <form id="form-reservation" action="#" method="post" novalidate>
+                <fieldset>
+                    <legend>Informations de réservation</legend>
+
+                    <div class="champ">
+                        <label for="res-nom">Nom :</label>
+                        <input type="text" id="res-nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+
+                    <div class="champ">
+                        <label for="res-date">Date :</label>
+                        <input type="date" id="res-date" name="date" required>
+                    </div>
+
+                    <div class="champ">
+                        <label for="res-personnes">Nombre de personnes :</label>
+                        <input type="number" id="res-personnes" name="personnes" min="1" max="20" value="2" required>
+                    </div>
+
+                    <button type="submit" class="btn-principal">Confirmer la réservation</button>
+                    <p id="res-message" class="message-info" aria-live="polite"></p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p><strong>Horaires :</strong> Du mardi au dimanche, 12h00 - 23h00</p>
+        <p><strong>Adresse :</strong> Avenue de l'Université, La Manouba | <strong>Tél :</strong> +216 71 000 000</p>
+        <p>&copy; 2026-2027 — Dar El Yasmin | Projet par Mariem Abed (2ème BI)</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

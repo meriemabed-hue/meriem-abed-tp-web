@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre-Feuille-Ciseaux - Mariem Abed</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Jeu Pierre-Feuille-Ciseaux</h1>
+        <p><a href="../index.html">← Retour à l'accueil TP</a></p>
+    </header>
+
+    <main class="conteneur">
+        <section class="boite-jeu">
+            <div class="scores">
+                <div class="score-bloc">
+                    <span class="score-label">Joueur</span>
+                    <span id="score-joueur" class="score-valeur">0</span>
+                </div>
+                <div class="score-bloc">
+                    <span class="score-label">Ordinateur</span>
+                    <span id="score-ordi" class="score-valeur">0</span>
+                </div>
+            </div>
+
+            <p class="consigne">Choisissez votre coup :</p>
+            <div class="boutons-choix">
+                <button type="button" class="btn-choix" data-choix="pierre">✊ Pierre</button>
+                <button type="button" class="btn-choix" data-choix="feuille">✋ Feuille</button>
+                <button type="button" class="btn-choix" data-choix="ciseaux">✌ Ciseaux</button>
+            </div>
+
+            <div id="zone-resultat" class="zone-resultat" aria-live="polite">
+                En attente de votre premier choix...
+            </div>
+
+            <button type="button" id="btn-reset" class="btn-reset">Rejouer / Réinitialiser</button>
+
+            <div class="historique">
+                <h2>Historique des manches</h2>
+                <ul id="liste-historique"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied-page">
+        <p>&copy; 2026-2027 — Mariem Abed | 2ème BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

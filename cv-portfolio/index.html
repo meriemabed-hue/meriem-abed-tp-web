@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV / Portfolio - Mariem Abed</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="haut" class="entete">
+        <div class="profil-grille">
+            <img src="images/profil.jpg" alt="Photo de profil de Mariem Abed" class="photo-profil">
+            <div>
+                <h1>Mariem Abed</h1>
+                <p class="sous-titre">Étudiante en 2ème année Business Intelligence (BI) — ESEN La Manouba</p>
+                <p>Passionnée par l'analyse de données, les bases de données et le développement web.</p>
+                <button type="button" id="btn-theme" class="btn-theme">Mode sombre</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="menu-nav" aria-label="Navigation principale">
+        <ul>
+            <li><a href="../index.html">Accueil TP</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#experiences">Expériences</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="conteneur">
+        <section id="formation" class="section-cv">
+            <h2>Formation</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Période</th>
+                        <th>Diplôme / Niveau</th>
+                        <th>Établissement</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025 - 2027</td>
+                        <td>Licence en Business Intelligence (2ème année)</td>
+                        <td>ESEN La Manouba</td>
+                    </tr>
+                    <tr>
+                        <td>2024 - 2025</td>
+                        <td>1ère année Licence en Informatique de Gestion</td>
+                        <td>ESEN La Manouba</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>Baccalauréat</td>
+                        <td>Lycée</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="experiences" class="section-cv">
+            <h2>Expériences &amp; Stages</h2>
+            <article class="carte">
+                <h3>Stage d'initiation (Été 2026)</h3>
+                <p><strong>Mission :</strong> Participation à la création de tableaux de bord et à la saisie/structuration de données.</p>
+                <ul>
+                    <li>Nettoyage et organisation des données sur Excel.</li>
+                    <li>Rédaction de rapports synthétiques pour l'équipe.</li>
+                </ul>
+            </article>
+            <article class="carte">
+                <h3>Travaux pratiques universitaires (2025 - 2026)</h3>
+                <p>Conception de bases de données relationnelles et développement de pages web statiques et dynamiques.</p>
+            </article>
+        </section>
+
+        <section id="competences" class="section-cv">
+            <h2>Compétences</h2>
+            <div class="grille-competences">
+                <div class="item-competence">
+                    <div class="label-competence">
+                        <span>HTML5 / CSS3</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="barre"><div class="niveau niveau-html"></div></div>
+                </div>
+                <div class="item-competence">
+                    <div class="label-competence">
+                        <span>JavaScript</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="barre"><div class="niveau niveau-js"></div></div>
+                </div>
+                <div class="item-competence">
+                    <div class="label-competence">
+                        <span>SQL / Bases de données</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="barre"><div class="niveau niveau-sql"></div></div>
+                </div>
+                <div class="item-competence">
+                    <div class="label-competence">
+                        <span>Excel / Power BI</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="barre"><div class="niveau niveau-bi"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="section-cv">
+            <h2>Projets réalisés</h2>
+            <div class="grille-projets">
+                <article class="carte">
+                    <h3>Site de Restaurant</h3>
+                    <p>Site vitrine responsive avec menu hamburger et formulaire de réservation.</p>
+                    <a href="../restaurant/index.html">Voir le projet</a>
+                </article>
+                <article class="carte">
+                    <h3>Application To-Do List</h3>
+                    <p>Gestion de tâches avec sauvegarde automatique dans localStorage.</p>
+                    <a href="../todo-list/index.html">Voir le projet</a>
+                </article>
+                <article class="carte">
+                    <h3>Convertisseur</h3>
+                    <p>Convertisseur d'unités et de devises avec inversion rapide.</p>
+                    <a href="../convertisseur/index.html">Voir le projet</a>
+                </article>
+                <article class="carte">
+                    <h3>Pierre-Feuille-Ciseaux</h3>
+                    <p>Jeu interactif contre l'ordinateur avec suivi des scores.</p>
+                    <a href="../pierre-feuille-ciseaux/index.html">Voir le projet</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section-cv">
+            <h2>Contact</h2>
+            <form id="form-contact" action="#" method="post" novalidate>
+                <fieldset>
+                    <legend>M'envoyer un message</legend>
+
+                    <div class="champ">
+                        <label for="nom">Nom complet :</label>
+                        <input type="text" id="nom" name="nom" placeholder="Saisir votre nom" required>
+                    </div>
+
+                    <div class="champ">
+                        <label for="email">Adresse e-mail :</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required>
+                    </div>
+
+                    <div class="champ">
+                        <label for="sujet">Sujet :</label>
+                        <select id="sujet" name="sujet">
+                            <option value="stage">Proposition de stage</option>
+                            <option value="collaboration">Collaboration sur un projet</option>
+                            <option value="autre">Autre demande</option>
+                        </select>
+                    </div>
+
+                    <div class="champ">
+                        <label for="message">Message :</label>
+                        <textarea id="message" name="message" rows="5" cols="40" placeholder="Écrivez votre message ici..." required></textarea>
+                    </div>
+
+                    <div class="boutons-form">
+                        <button type="submit" class="btn-principal">Envoyer</button>
+                        <button type="reset" class="btn-secondaire">Effacer</button>
+                    </div>
+
+                    <p id="message-confirmation" class="message-info" aria-live="polite"></p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <button type="button" id="btn-haut" class="btn-haut" title="Retour en haut">↑</button>
+
+    <footer class="pied-page">
+        <p>&copy; 2026-2027 — Mariem Abed | 2ème BI — ESEN La Manouba</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
